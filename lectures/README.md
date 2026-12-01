@@ -3,6 +3,7 @@
 
 ## Anesthesia Resident Lectures 
 - [Intern Intro to Transplant](<./Intern Liver Transplant.pdf>)
+- [Intern Renal and Hepatic review](<./Intern Renal and Hepatic review.pptx>)
 - [CA-1 Fluids lecture notes](<./Fluids and Electrolytes_ CA-1 no debate.pdf>)
 - [CA-2 Abdominal transplant](<./Abdominal Transplant CA-2.pptx>)
 
