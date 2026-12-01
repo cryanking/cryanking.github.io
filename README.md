@@ -55,5 +55,5 @@ At this time I am not accepting students or post-docs.
 * **Transplant Care:** Provide specialized anesthesia care for complex abdominal transplant procedures, personally delivering care for a significant portion of all liver transplants at BJH (21% of the total in 2025). 
 
 <!-- ideas: add review of tools, competencies, approaches
----
-*Built with Markdown. Maintained in a GitHub repository.*
+--->
+
